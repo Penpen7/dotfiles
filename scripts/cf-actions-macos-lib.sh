@@ -94,7 +94,9 @@ wait_for_cache() {
     for i in $(seq 1 12); do
         status=$(curl -4 -s -o /dev/null -w '%{http_code}' "$CACHE_URL" || true)
         echo "nix-cache-info: $status (attempt $i)" >&2
-        [[ "$status" == 200 ]] && return 0
+        # nix-cache-info はバケットポリシーで消えていることがあり、その場合は 404 になる。
+        # 404 はオリジンまで届いた (Bot Fight Mode を抜けた) ことを示すので成功とみなす。
+        [[ "$status" == 200 || "$status" == 404 ]] && return 0
         sleep 5
     done
     return 1
