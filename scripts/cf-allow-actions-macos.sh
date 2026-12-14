@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Meta API の actions_macos の範囲を許可ルールとして同期し (足りない範囲は作り、
-# 一覧から外れた範囲は消す)、nix.u-naoki.com の nix-cache-info が 200 を返すまで待つ。
-# 返らなければ exit 1。
+# 一覧から外れた範囲は消す)、nix.u-naoki.com の nix-cache-info が 200 か 404 を返すまで待つ。
+# 404 はバケットポリシーで消えている場合で、オリジンまで届いているので成功とみなす。
+# どちらも返らなければ exit 1。
 #
 # Env:
 #   CLOUDFLARE_API_TOKEN, CLOUDFLARE_ZONE_ID  (必須)
