@@ -1,17 +1,17 @@
 { pkgs }:
 pkgs.buildNpmPackage {
   pname = "takt";
-  version = "unstable-2026-11-22";
+  version = "unstable-2026-12-15";
 
   src = pkgs.fetchFromGitHub {
     owner = "nrslib";
     repo = "takt";
-    rev = "d591bd45df08d3c30286ed4c47fe6509104e945b";
-    hash = "sha256-TyAwqMsenUmCfFRu67MA5zJTVunWjX8qLRHycMBWh4U=";
+    rev = "354ac9d8ca1480bfbc02a0a86dfb4deda322fda1";
+    hash = "sha256-BoT9ATe81FtX3aVFp/guzEvaDdkLqFBNav9bFmMCdcM=";
   };
 
   npmDepsFetcherVersion = 2;
-  npmDepsHash = "sha256-wuNotYAoSKFKb8WcPPaozM0eak9k60z47wXf4O6EoZI=";
+  npmDepsHash = "sha256-U7mYVLIr8h6YGSaTEExuGPzPJyNV9bhZwmwaaghH800=";
 
   # playwright の postinstall がビルド時にブラウザをダウンロードしようとして失敗するため抑止
   PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD = "1";
