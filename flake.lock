@@ -24,11 +24,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797813510,
-        "narHash": "sha256-HLKZYEd8hiQLCxdOdLCX1bIxSy1M2Xd6q2vR6mC1380=",
+        "lastModified": 1797907894,
+        "narHash": "sha256-DV4QYISXkP4RlSkBndea/Y2E2UGyqmMgKDxHC7hFpvs=",
         "owner": "Penpen7",
         "repo": "browser.nix",
-        "rev": "34eed2ce25c1112952625abfc74850e77a9d3ea7",
+        "rev": "34a115dbb4055f0643319be695cec66c475b0792",
         "type": "github"
       },
       "original": {
@@ -94,11 +94,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797815796,
-        "narHash": "sha256-DVhh6FBWhNCP/NzgtHKktI8FXm163JDjpX1DCwShFcg=",
+        "lastModified": 1797895189,
+        "narHash": "sha256-2V/4Rjnoj03zHPd8u4Y1iREXmCli9cF/SktcbP6Ge4I=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "1292bd7ad19090ec8257dbbc5ad5eda19e065f0a",
+        "rev": "85679df5b9599b65f9585b2cd0a763839bc3b5e5",
         "type": "github"
       },
       "original": {
@@ -110,11 +110,11 @@
     "homebrew-cask": {
       "flake": false,
       "locked": {
-        "lastModified": 1797819934,
-        "narHash": "sha256-Xe0mp7vHFhwLwlJ8BQ5wj4yF2drJL8JK8PmQf/j6nzY=",
+        "lastModified": 1797910746,
+        "narHash": "sha256-urC93qpXeE7nNRu+EiceLh4ueQCKcJ8ECQoCy+04Qao=",
         "owner": "homebrew",
         "repo": "homebrew-cask",
-        "rev": "83e63b273c45394d0270b179212538b17e259d3f",
+        "rev": "32a17a9ab296c2e6dcd99d8d9192992035cbb785",
         "type": "github"
       },
       "original": {
@@ -126,11 +126,11 @@
     "homebrew-core": {
       "flake": false,
       "locked": {
-        "lastModified": 1797824397,
-        "narHash": "sha256-Il/HzxifkybizvPlPDH+qyNLG5/dEt0kMd1h9x8HGBc=",
+        "lastModified": 1797914496,
+        "narHash": "sha256-0eezBJW3Pjg1ewsDOVHjKs5XU9zUl88z0gaPtyx45rE=",
         "owner": "homebrew",
         "repo": "homebrew-core",
-        "rev": "9cf3f122e64760479fb3ac12577d92f300eb6aa7",
+        "rev": "6bb8ce18550c5e404f9d8db1d58640607d7d2f8c",
         "type": "github"
       },
       "original": {
@@ -149,11 +149,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1797811763,
-        "narHash": "sha256-5RvEbzgsGxak6qegalQ9cw4s8y3rFUfz18P1G70m1Gk=",
+        "lastModified": 1797914558,
+        "narHash": "sha256-GfnyDbRNTTvoq4JnLSy+d3jRMTDyklHALmmctLYRoto=",
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "rev": "5a567e45e3b8f99f4d25e4f53649c20dfbcbaa07",
+        "rev": "e74d995463b46319bf3099c232e768a1316e562c",
         "type": "github"
       },
       "original": {
@@ -169,11 +169,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797704897,
-        "narHash": "sha256-zSyRea/mnNy15YCqh1lnbk+9x14NIbIjcvKBaXjFzQk=",
+        "lastModified": 1797826184,
+        "narHash": "sha256-F3Q/AtsAfCZYh64tM68Z9QYr+jjX+nSj7g2GjlFd0eo=",
         "owner": "LnL7",
         "repo": "nix-darwin",
-        "rev": "1396a335e0dc37fe89054a3ebb8dca21361af30d",
+        "rev": "b5cf18e386c429d26c9e53d47b03da68cf2121a0",
         "type": "github"
       },
       "original": {
@@ -207,11 +207,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797741009,
-        "narHash": "sha256-3n0ZCxx7l8505Li0vV/kNqUnKIGDjjma9O2CrPEL4kk=",
+        "lastModified": 1797829261,
+        "narHash": "sha256-m3gbkdeBhtPX90KtPc9eKD02jIzk3c20kSdJ2+ABt+E=",
         "owner": "nix-community",
         "repo": "nix-vscode-extensions",
-        "rev": "10e2fb518dfc4d48afc9e82a3dc943d2ab2ec9ad",
+        "rev": "e97311b91f6672be08807cf2e8ef7a9351aa3e45",
         "type": "github"
       },
       "original": {
@@ -274,11 +274,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797752985,
-        "narHash": "sha256-7OztTGEjvu6ZBxzPvShvTuGO+hN85R8HHRMrDNWEkFQ=",
+        "lastModified": 1797842411,
+        "narHash": "sha256-8nGcDiriZBI7ROvf+UuLGXMeDtNvRxAADfAHt90TKMo=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "61811966f23788444354669db4eaaa843e5a45fb",
+        "rev": "eb3ba250edb172dd250eb0665c8e46b39f6a7e8d",
         "type": "github"
       },
       "original": {
