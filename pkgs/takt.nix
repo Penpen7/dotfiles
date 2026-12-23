@@ -6,8 +6,8 @@ pkgs.buildNpmPackage {
   src = pkgs.fetchFromGitHub {
     owner = "nrslib";
     repo = "takt";
-    rev = "5637b1e6c905c1237dd4c0019ea902186addbe2c";
-    hash = "sha256-L6RZuy1AKg/E+jRd58DguE7ep36JYrHOHjBh22YCkZg=";
+    rev = "301d8ca3d7e8d104dc41a4cf3d909a3d01c0eff2";
+    hash = "sha256-vtEIrjzxPamN7TwAxD4n+V4PIl5PbYeZtE7DG4uLWS8=";
   };
 
   npmDepsFetcherVersion = 2;
