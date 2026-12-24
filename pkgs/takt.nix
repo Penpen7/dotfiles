@@ -1,13 +1,13 @@
 { pkgs }:
 pkgs.buildNpmPackage {
   pname = "takt";
-  version = "unstable-2026-12-22";
+  version = "unstable-2026-12-24";
 
   src = pkgs.fetchFromGitHub {
     owner = "nrslib";
     repo = "takt";
-    rev = "301d8ca3d7e8d104dc41a4cf3d909a3d01c0eff2";
-    hash = "sha256-vtEIrjzxPamN7TwAxD4n+V4PIl5PbYeZtE7DG4uLWS8=";
+    rev = "111e02826ecd5239d1693518770805aafb5319b8";
+    hash = "sha256-KwuO2ZuIaTDZqAaaZR43eprGwtaml/R206ztgI58+eI=";
   };
 
   npmDepsFetcherVersion = 2;
