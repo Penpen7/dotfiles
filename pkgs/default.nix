@@ -13,6 +13,21 @@
     mise = import ./mise.nix { pkgs = final; };
     tableplus = import ./tableplus.nix { pkgs = final; };
     cleanshot = import ./cleanshot.nix { pkgs = final; };
+    # 2026-12-05 に判明した HashiCorp の CI 侵害 (HCSEC-2026-64) を受け、
+    # 12/5 より前にリリースされた v1.17.3 (2026-12-02) のソースに固定する。
+    # 調査完了と署名鍵のローテーションが確認できるまでは、nixpkgs 側が
+    # 更新されても上げない。上げる場合は version / hash / vendorHash を
+    # 手動で更新すること。
+    terraform = prev.terraform.overrideAttrs (old: rec {
+      version = "1.17.3";
+      src = final.fetchFromGitHub {
+        owner = "hashicorp";
+        repo = "terraform";
+        rev = "v${version}";
+        hash = "sha256-BAaRGiCmRVt2iiB3jDM3oKs4FWFdNtT5llpMmiNTMQ8=";
+      };
+      vendorHash = "sha256-lZTvnHO1PSboNZNEmp8eRIBOR10ilsZ/lsPcTm8JUCo=";
+    });
     # swift-collections 1.7.6 は darwin で install_name_tool がヘッダの空き不足で失敗する
     # (pam-watchid が依存)。nixpkgs では NixOS/nixpkgs#590962 で修正済みなので、
     # nixpkgs-unstable に入ったら削除する。
