@@ -1,10 +1,10 @@
 { pkgs }:
 pkgs.tmuxPlugins.tmux-powerline.overrideAttrs (_: {
-  version = "unstable-2026-10-08";
+  version = "unstable-2026-12-02";
   src = pkgs.fetchFromGitHub {
     owner = "erikw";
     repo = "tmux-powerline";
-    rev = "67e21efaeb560443c741e240b74ce7f3995c765d";
-    hash = "sha256-gdJ/cZfCByLlf5qnjcODuITZMCUtSFxXMo4tvoeuBto=";
+    rev = "84c3d7421586636f2312f56bbc01b5a7d706de1a";
+    hash = "sha256-mvm8ckihdnp2ucZeiXi5jJfnErn0/KlFAgtlEizwyDQ=";
   };
 })
