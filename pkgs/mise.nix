@@ -1,6 +1,6 @@
 { pkgs }:
 let
-  version = "2026.12.17";
+  version = "2026.12.18";
 
   # nixpkgs の mise は Rust ソースからビルドされてしまうため、
   # GitHub Releases のビルド済みバイナリを取得してビルドを回避する。
@@ -8,19 +8,19 @@ let
     {
       aarch64-darwin = {
         asset = "macos-arm64";
-        sha256 = "724274b42e33c104086a3c8b887f2272e6ed2e0deff399b8dab142645e808e4b";
+        sha256 = "f150c7a0dd4ae3fe45515fc341afba7bd783990e71a72323e80db7bd8e481e33";
       };
       x86_64-darwin = {
         asset = "macos-x64";
-        sha256 = "174bb2f94463dbd2513215d0792cc8e0df63c4e3c81c23c04f5bea011f81f080";
+        sha256 = "8b42466f4f88d24d49d4c6c507f91232ed595aea42022d481f0430183cceb382";
       };
       aarch64-linux = {
         asset = "linux-arm64";
-        sha256 = "c7d8159bbfa8539d91153066784d19de8f7c204f870dd2ad11f1bb12590dfb6a";
+        sha256 = "b5879cc14029d1841f5ef1123052fb4ab1ac0feb720ed1a7e4fd034553963e63";
       };
       x86_64-linux = {
         asset = "linux-x64";
-        sha256 = "1329f4460fb0b3cb086a9ed41d638bc962061e2830371bbc2d3e2e9828c12da6";
+        sha256 = "242c1857896a8784cc23591a21edbd31cfe868e362946e01e5afee5106bb7b23";
       };
     }
     .${pkgs.stdenv.hostPlatform.system}
